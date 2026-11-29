@@ -508,6 +508,17 @@
   </xsl:if>
 </xsl:template>
 
+<!-- Link to the recording of the talk (YouTube). Shown only when the talk has video="URL".
+     Add video="..." only after the authors have agreed to publish the recording. -->
+<xsl:template name="talk-video">
+  <xsl:if test="@video!=''">
+    <span class="talk-pages">
+      <a target="_blank" rel="noopener">
+        <xsl:attribute name="href"><xsl:value-of select="@video" /></xsl:attribute>Video</a>
+    </span>
+  </xsl:if>
+</xsl:template>
+
 <xsl:template match="talk">
   <li class="talk-item">
     <div class="talk-author">
@@ -519,7 +530,7 @@
       </xsl:if>
       <xsl:value-of select="@author" />
     </div>
-    <div class="talk-title">&#x201C;<xsl:value-of select="@title" />&#x201D;<xsl:call-template name="proc-pages" /></div>
+    <div class="talk-title">&#x201C;<xsl:value-of select="@title" />&#x201D;<xsl:call-template name="proc-pages" /><xsl:call-template name="talk-video" /></div>
   </li>
 </xsl:template>
 
@@ -529,7 +540,7 @@
       <span class="talk-badge badge-invited">Invited</span>
       <xsl:value-of select="@author" />
     </div>
-    <div class="talk-title">&#x201C;<xsl:value-of select="@title" />&#x201D;<xsl:call-template name="proc-pages" /></div>
+    <div class="talk-title">&#x201C;<xsl:value-of select="@title" />&#x201D;<xsl:call-template name="proc-pages" /><xsl:call-template name="talk-video" /></div>
   </li>
 </xsl:template>
 

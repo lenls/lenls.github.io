@@ -121,7 +121,7 @@ series, in accordance with the contract between Springer Nature Switzerland AG a
 </session>
 
 <session time="15:30-17:00" name="Logic and proof theory" chair="Koji Mineshima">
-  <talk author="Hinari Daido and Daisuke Bekki" title="Disjunctive Anaphora in Dependent Type Semantics and its Automated Theorem Prover" number="4" cat="long" pages="7" />
+  <talk author="Hinari Daido and Daisuke Bekki" title="Disjunctive Anaphora in Dependent Type Semantics and its Automated Theorem Prover" number="4" cat="long" pages="7" video="https://youtu.be/HrIkQWfPra4" />
   <talk author="Timothée Bernard and Philippe de Groote" title="Two ways to be a singer: eventive and dispositional readings in perspective semantics" number="30" cat="long" pages="4" />
   <talk author="Kohei Kishida" title="Aristotle's Substructural Sequent Calculus (Extended Abstract)" number="37" cat="long" pages="6" />
 </session>
@@ -141,7 +141,7 @@ series, in accordance with the contract between Springer Nature Switzerland AG a
 
 <session time="13:30-15:00" name="Experimental and computational approaches" chair="Grégoire Winterstein">
   <talk author="Yixuan Yan" title="Dissociating Disjunctive Meaning from Clause-type Restrictions: Evidence from Child Mandarin" number="3" cat="long" pages="5" />
-  <talk author="Kotomi Fujita, Daniel Plesniak, Haruka Fukushima and Daisuke Bekki" title="Analysis and Experimental Verification of Weak Crossover in the Double Object and Oblique Dative Constructions" number="32" cat="long" pages="6" />
+  <talk author="Kotomi Fujita, Daniel Plesniak, Haruka Fukushima and Daisuke Bekki" title="Analysis and Experimental Verification of Weak Crossover in the Double Object and Oblique Dative Constructions" number="32" cat="long" pages="6" video="https://youtu.be/mhH8m57yHCY" />
   <talk author="Lisa Bylinina" title="Augustinian Language Learning: What Ostensive Definition Can and Cannot Teach a Small Language Model" number="24" cat="short" pages="6" />
 </session>
 
