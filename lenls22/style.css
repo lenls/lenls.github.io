@@ -477,11 +477,12 @@ a:hover { color: var(--teal); text-decoration: underline; }
 .talk-author { font-weight: 600; font-size: .88rem; color: var(--text); }
 .talk-title  { font-style: italic; color: var(--text-muted); font-size: .86rem; }
 .talk-pages  { font-style: normal; font-size: .78rem; margin-left: .5rem; white-space: nowrap; }
-.talk-pages a { color: var(--teal); text-decoration: none; }
-.talk-pages a:hover { text-decoration: underline; }
+.talk-pages a { font-size: .72rem; color: var(--teal); text-decoration: none; vertical-align: .05em;
+                border: 1px solid var(--teal); border-radius: 4px; padding: .05rem .45rem; }
+.talk-pages a:hover { background: var(--teal); color: var(--white); }
 /* Link to the recording of the talk (YouTube): light teal box with a play mark */
 .talk-video  { font-style: normal; font-size: .72rem; margin-left: .5rem; white-space: nowrap; vertical-align: .05em;
-               color: var(--teal-dark); background: var(--teal-light); border: 1px solid var(--teal);
+               color: var(--teal); border: 1px solid var(--teal);
                border-radius: 4px; padding: .05rem .45rem; text-decoration: none; }
 .talk-video:hover { background: var(--teal); color: var(--white); }
 
