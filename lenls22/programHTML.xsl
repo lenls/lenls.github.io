@@ -512,10 +512,8 @@
      Add video="..." only after the authors have agreed to publish the recording. -->
 <xsl:template name="talk-video">
   <xsl:if test="@video!=''">
-    <span class="talk-pages">
-      <a target="_blank" rel="noopener">
-        <xsl:attribute name="href"><xsl:value-of select="@video" /></xsl:attribute>Video</a>
-    </span>
+    <a class="talk-video" target="_blank" rel="noopener">
+      <xsl:attribute name="href"><xsl:value-of select="@video" /></xsl:attribute>&#9654;&#160;Video</a>
   </xsl:if>
 </xsl:template>
 
